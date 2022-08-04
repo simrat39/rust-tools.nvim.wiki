@@ -1,5 +1,3 @@
-## Debugging
-
 Depends on:
 1. [nvim-dap](https://github.com/mfussenegger/nvim-dap)
 2. [lldb-vscode](https://lldb.llvm.org/) (Comes with an installation of lldb)
