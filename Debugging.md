@@ -19,7 +19,7 @@ Put your cursor on any test module or function, enter the hover actions menu and
 
 Future support for code lenses and telescope/runnables is also planned.
 
-### A better debugging experience...
+### CodeLLDB: A better debugging experience...
 For basic debugging, lldb-vscode is good enough. But if you want something
 better, you might wanna read this section.
 
