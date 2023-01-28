@@ -5,7 +5,7 @@ local opts = {
   -- other configurations  
   server = {
     settings = {
-      ['rust-analyzer'] {
+      ['rust-analyzer'] = {
         cargo = {
           autoReload = true
         }
