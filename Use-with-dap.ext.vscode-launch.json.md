@@ -1,8 +1,8 @@
 ## Overview
 
-The dap plugin provides support for loading VSCode style `launch.json` with `require('dap.ext.vscode').load_launchjs`.
+`nvim-dap` supports loading VSCode style `launch.json` with `require('dap.ext.vscode').load_launchjs()`.
 
-However since rust-tools internally defines the adapter as `rt_lldb` and the default `dap.ext.vscode` behaviour is to map names of configuration types to adapter types (`rust` configurations to `rust` adapters), we get below error if we try to use the `rt_lldb` adapter in our `launch.json`:
+However since `rust-tools` internally defines the adapter as `rt_lldb` and the default `dap.ext.vscode` behaviour is to map names of configuration types to adapter types (`rust` configurations to `rust` adapters), we get below error if we try to use the `rt_lldb` adapter in our `launch.json`:
 
 ```
 No configuration found for `rust`. You need to add configs to `dap.configurations.rust` (See `:h dap-configuration`)
@@ -12,7 +12,8 @@ No configuration found for `rust`. You need to add configs to `dap.configuration
 
 Fortunately `dap.ext.vscode` provides an override mapping to change this behaviour. 
 
-```vim
+```lua
+-- a nil path defaults to .vscode/launch.json
 require('dap.ext.vscode').load_launchjs(nil, {rt_lldb={'rust'}})
 ```
 
