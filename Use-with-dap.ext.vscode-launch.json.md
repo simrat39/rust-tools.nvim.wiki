@@ -12,6 +12,10 @@ No configuration found for `rust`. You need to add configs to `dap.configuration
 
 Fortunately `dap.ext.vscode` provides an override mapping to change this behaviour. 
 
+See `:help dap.ext.vscode.load_launchjs` for more details.
+
+Update your configuration to pass in the table `{rt_lldb={'rust'}`:
+
 ```lua
 -- a nil path defaults to .vscode/launch.json
 require('dap.ext.vscode').load_launchjs(nil, {rt_lldb={'rust'}})
