@@ -94,27 +94,22 @@ Set this to `"all"` to pass `--all-features` to cargo.
 **Description**: Unsets `#[cfg(test)]` for the specified crates.  
 
 ---
-**`rust-analyzer.checkOnSave.allTargets`**: `boolean`,   
+**`rust-analyzer.check.allTargets`**: `boolean`,   
 **Default**: `true`  
 **Description**: Check all targets and tests (`--all-targets`).  
 
 ---
-**`rust-analyzer.checkOnSave.command`**: `string`,   
-**Default**: `check`  
-**Description**: Cargo command to use for `cargo check`.  
-
----
-**`rust-analyzer.checkOnSave.enable`**: `boolean`,   
+**`rust-analyzer.checkOnSave`**: `boolean`,   
 **Default**: `true`  
 **Description**: Run specified `cargo check` command for diagnostics on save.  
 
 ---
-**`rust-analyzer.checkOnSave.extraArgs`**: `array`,   
+**`rust-analyzer.check.extraArgs`**: `array`,   
 **Default**: `[]`  
 **Description**: Extra arguments for `cargo check`.  
 
 ---
-**`rust-analyzer.checkOnSave.features`**: `null`,   
+**`rust-analyzer.check.features`**: `null`,   
 **Default**: `null`  
 **Description**: List of features to activate. Defaults to
 `#rust-analyzer.cargo.features#`.
@@ -122,13 +117,13 @@ Set this to `"all"` to pass `--all-features` to cargo.
 Set to `"all"` to pass `--all-features` to Cargo.  
 
 ---
-**`rust-analyzer.checkOnSave.noDefaultFeatures`**: `null`, `boolean`,   
+**`rust-analyzer.check.noDefaultFeatures`**: `null`, `boolean`,   
 **Default**: `null`  
 **Description**: Whether to pass `--no-default-features` to Cargo. Defaults to
 `#rust-analyzer.cargo.noDefaultFeatures#`.  
 
 ---
-**`rust-analyzer.checkOnSave.overrideCommand`**: `null`, `array`,   
+**`rust-analyzer.check.overrideCommand`**: `null`, `array`,   
 **Default**: `null`  
 **Description**: Override the command rust-analyzer uses instead of `cargo check` for
 diagnostics on save. The command is required to output json and
@@ -146,7 +141,7 @@ cargo check --workspace --message-format=json --all-targets
 .  
 
 ---
-**`rust-analyzer.checkOnSave.target`**: `null`, `string`,   
+**`rust-analyzer.check.target`**: `null`, `string`,   
 **Default**: `null`  
 **Description**: Check for a specific target. Defaults to
 `#rust-analyzer.cargo.target#`.  
