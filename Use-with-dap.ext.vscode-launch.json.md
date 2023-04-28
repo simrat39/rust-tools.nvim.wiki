@@ -10,11 +10,11 @@ No configuration found for `rust`. You need to add configs to `dap.configuration
 
 ## [Solution](https://github.com/simrat39/rust-tools.nvim/issues/373)
 
-Fortunately `dap.ext.vscode` provides an override mapping to change this behaviour. 
+Fortunately `load_launchjs` provides an override mapping to change this behaviour. 
+
+Update your configuration to pass in the table `{rt_lldb={'rust'}` in 2nd arg.
 
 See `:help dap.ext.vscode.load_launchjs` for more details.
-
-Update your configuration to pass in the table `{rt_lldb={'rust'}`:
 
 ```lua
 -- a nil path defaults to .vscode/launch.json
