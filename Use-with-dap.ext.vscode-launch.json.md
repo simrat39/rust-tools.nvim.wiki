@@ -21,17 +21,17 @@ Here's a sample `.vscode/launch.json`:
 
 ```json
 {
-   "version": "0.2.0",
-   "configurations": [
-       {
-           "name": "Launch",
-           "type": "rt_lldb",
-		   "request": "launch",
-		   "cwd": "${workspaceFolder}",
-		   "program": "${workspaceFolder}/target/debug/${workspaceFolderBasename}",
-		   "stopAtEntry": true
-       }
-   ]
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Launch",
+            "type": "rt_lldb",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "program": "${workspaceFolder}/target/debug/${workspaceFolderBasename}",
+            "stopAtEntry": true
+        }
+    ]
 }
 ```
 
