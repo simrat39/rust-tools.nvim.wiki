@@ -52,8 +52,7 @@ end
 local opts = {
     -- ... other configs
     dap = {
-        adapter = require('rust-tools.dap').get_codelldb_adapter(
-            codelldb_path, liblldb_path)
+        adapter = require('rust-tools.dap').get_codelldb_adapter(codelldb_path, liblldb_path)
     }
 }
 
@@ -61,19 +60,20 @@ local opts = {
 require('rust-tools').setup(opts)
 ```
 
-Alternatively you can install codelldb using [mason](https://github.com/williamboman/mason.nvim). Package is called `codelldb`. Update then configuration to point to the binaries where mason would download them. This would make reproducible neovim configurations easier. 
+Alternatively you can install `codelldb` using [mason](https://github.com/williamboman/mason.nvim). Update then configuration to point to the binaries where mason would download them.
 ```lua
--- Assuming Linux path
-HOME_PATH = os.getenv "HOME"
-MASON_PATH = HOME_PATH .. "/.local/share/nvim/mason/packages"
-local codelldb_path = MASON_PATH .. "/codelldb/extension/adapter/codelldb"
-local liblldb_path = MASON_PATH .. "/codelldb/extension/lldb/lib/liblldb.so"
--- ...
-local options{
-    -- ... other options
+-- Assuming Linux
+HOME_PATH = os.getenv("HOME") .. "/"
+MASON_PATH = HOME_PATH .. ".local/share/nvim/mason/packages/"
+local codelldb_path = MASON_PATH .. "codelldb/extension/adapter/codelldb"
+local liblldb_path = MASON_PATH .. "codelldb/extension/lldb/lib/liblldb.so"
+
+local opts = {
+    -- ... other configs
     dap = {
         adapter = require("rust-tools.dap").get_codelldb_adapter(codelldb_path, liblldb_path),
     }
 }
-return options
+-- Normal setup
+require('rust-tool').setup(opts)
 ```
